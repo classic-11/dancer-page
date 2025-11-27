@@ -1,0 +1,10 @@
+:host, html, body {
+  text-align: left;
+  margin: 0;
+  padding: 0;
+}
+
+app-header, app-dancer, app-footer {
+  display: block;
+  margin-left: 40px;
+}

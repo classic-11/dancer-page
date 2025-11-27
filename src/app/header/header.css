@@ -1,0 +1,13 @@
+header {
+  text-align: left;
+  margin-top: 20px;
+  margin-left: 40px;
+}
+
+h1 {
+  color: red;
+  font-size: 40px;
+  font-weight: bold;
+  font-family: 'Times New Roman', serif;
+  margin: 0;
+}
